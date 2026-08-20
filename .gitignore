@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+build/
+dist/
+Output/
+*.spec
+
+.venv/
+venv/
+
+_test*/
+tmp/
+*.tmp
+
+.idea/
+.vscode/
